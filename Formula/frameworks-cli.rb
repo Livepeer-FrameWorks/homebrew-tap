@@ -7,18 +7,18 @@ class FrameworksCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v#{version}/frameworks-cli-v#{version}-darwin-arm64.zip"
-      sha256 "be4a338b8e25dd531c0f7f866920997289b1fb312305d1fd74cdd91faefc12cb"
+      sha256 "807cd0d0b3f28c20481e5748378384c5472d8cdbb7e97bf8e1a7d19c6c71b15b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v#{version}/frameworks-cli-v#{version}-linux-arm64.tar.gz"
-      sha256 "a7636aff80b83f3152bd8369150477fa1cb4bfa7f6e3a34b48b74ae7a7d07b4f"
+      sha256 "64c96b8ad22aee0918be51d22248b6655094a90d37e66e6937efdd8e83dc8f38"
     end
     on_intel do
       url "https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v#{version}/frameworks-cli-v#{version}-linux-amd64.tar.gz"
-      sha256 "40d1ae7a9741e4c9409ea4b3242acf213cca93c046d32241120c431efba1a85a"
+      sha256 "21ef42443f3bb6b86fe392c9b507ecd404992464b24354f46db3bc9cc081a358"
     end
   end
 

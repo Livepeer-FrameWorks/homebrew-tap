@@ -1,6 +1,6 @@
 cask "frameworks" do
   version "0.3.18"
-  sha256 "b469742abcea1261eb998f21156fe09a40cf66ae2d1fd66c44332088557aee37"
+  sha256 "8e1b629732a06441a7e9aa174ae76227e7c5774436f5133f7d81bf7b13a6a8dd"
 
   url "https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v#{version}/FrameWorks-v#{version}.zip"
   name "FrameWorks"
