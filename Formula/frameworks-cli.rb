@@ -1,24 +1,24 @@
 class FrameworksCli < Formula
   desc "FrameWorks CLI - Multi-tenant live streaming platform management"
   homepage "https://github.com/Livepeer-FrameWorks/monorepo"
-  version "0.3.17"
+  version "0.3.18"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v#{version}/frameworks-cli-v#{version}-darwin-arm64.zip"
-      sha256 "b584afe0b063f6b1bcbefe0d0ee8d95b345db9d2c50b56c89acd24d26f2fd3ea"
+      sha256 "be4a338b8e25dd531c0f7f866920997289b1fb312305d1fd74cdd91faefc12cb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v#{version}/frameworks-cli-v#{version}-linux-arm64.tar.gz"
-      sha256 "055494f9af82a0cbca7878961239defbf68c48d0cc37e479a38929548c1bb328"
+      sha256 "a7636aff80b83f3152bd8369150477fa1cb4bfa7f6e3a34b48b74ae7a7d07b4f"
     end
     on_intel do
       url "https://github.com/Livepeer-FrameWorks/monorepo/releases/download/v#{version}/frameworks-cli-v#{version}-linux-amd64.tar.gz"
-      sha256 "acc648230d6b068198b9b3cd6f59ab08cb141055a780ca5ce24bc6a94dcbf3aa"
+      sha256 "40d1ae7a9741e4c9409ea4b3242acf213cca93c046d32241120c431efba1a85a"
     end
   end
 
